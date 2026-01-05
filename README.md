@@ -30,7 +30,7 @@ A arquitetura contempla:
   - Grafana
 
 📐 **Diagrama da topologia:**
-- `/diagrams/topologia infra servicos de redes.drawio(1).svg`
+![Topologia da Infraestrutura](./diagrams/topologia%20infra%20servicos%20de%20redes.drawio(1).svg)
 ---
 
 ## 🛠 Tecnologias Utilizadas
